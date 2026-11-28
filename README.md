@@ -18,7 +18,6 @@
 |---------|--------------|-----------|
 | 🐝 [**HiveWatch**](https://github.com/akash98-ss/HiveWatch) | SSH honeypot deployed on AWS: logs login attempts and commands, live dashboard, GeoIP, MITRE ATT&CK tagging, Discord/Telegram alerts | Python, SQLite, paramiko |
 | 🕹️ [**NullQuest**](https://github.com/akash98-ss/NullQuest) | Terminal hacking game with 7 levels (Base64, Caesar, log analysis, hash cracking, nmap, SQL injection, layered encodings) and a detailed debrief | Python |
-| 🧩 [**crackme-factory**](https://github.com/akash98-ss/crackme-factory) | Generates reverse-engineering challenges with random passwords, tiered hints and write-ups | Python |
 | 🔍 **Peel / retool** | Static triage tool: file type, hashes, entropy, PE/ELF headers, flagged strings, hexdump | Bash, Python |
 | 🔎 **JSA-TOOL** | Recon and static-analysis tool for JavaScript | Node.js |
 | 🗺️ **reflection-mapper** | Security tool packaged as an installable Python package with full documentation | Python |
